@@ -103,6 +103,10 @@ Software Engineer with experience building software applications from database d
     <img src="https://img.shields.io/badge/UNITY-000000?style=flat-square&logo=unity&logoColor=white" height="28" alt="Unity" />
   </a>
 </p>
----
+
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nikola-radenkovic-ab746b3b7) 
+<p align="left">
+  <a href="https://www.linkedin.com/in/nikola-radenkovic-ab746b3b7" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
+  </a>
+</p>
