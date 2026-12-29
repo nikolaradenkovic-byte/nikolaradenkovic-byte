@@ -1,8 +1,7 @@
 # 💫 About Me:
-Software Engineer with experience building software <br>applications from database design and backend APIs <br>down to mobile applications. Worked closely with team <br>members to resolve technical issues and deliver <br>production features. Seeking a Junior Software Engineer <br>position.
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nikola-radenkovic-ab746b3b7) 
+Software Engineer with experience building software applications from database design and backend APIs down to mobile applications. Worked closely with team members to resolve technical issues and deliver production features. Seeking a Junior Software Engineer position.
+---
+## Tech Stack
 
 ### Languages
 <p align="left">
@@ -85,4 +84,5 @@ Software Engineer with experience building software <br>applications from databa
 </p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=nikolaradenkovic-byte&icon=0&color=02D8E9)](https://visitcount.itsvg.in)
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nikola-radenkovic-ab746b3b7) 
