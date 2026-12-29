@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 Software Engineer with experience building software applications from database design and backend APIs down to mobile applications. Worked closely with team members to resolve technical issues and deliver production features. Seeking a Junior Software Engineer position.
 ## 💻 Tech Stack
 
@@ -111,5 +111,8 @@ Software Engineer with experience building software applications from database d
 <p align="left">
   <a href="https://www.linkedin.com/in/nikola-radenkovic-ab746b3b7" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nikolaradenkovic04@gmail.com">
+    <img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/gmail-auto.svg" height="50" alt="Email" />
   </a>
 </p>
