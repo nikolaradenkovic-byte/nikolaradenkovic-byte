@@ -52,10 +52,10 @@ Software Engineer with experience building software applications from database d
     <img src="https://skillicons.dev/icons?i=react" height="48" alt="React" />
   </a>
   <a href="https://expo.dev" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/EXPO-000020?style=flat-square&logo=expo&logoColor=white" height="28" alt="Expo (React Native)" />
+    <img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/expo-auto.svg" height="50" alt="Expo (React Native)" />
   </a>
   <a href="https://axios-http.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/AXIOS-5A29E4?style=flat-square&logo=axios&logoColor=white" height="28" alt="Axios" />
+    <img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/axios-auto.svg" height="50" alt="Axios" />
   </a>
 </p>
 
@@ -65,7 +65,10 @@ Software Engineer with experience building software applications from database d
     <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" />
   </a>
   <a href="https://www.microsoft.com/sql-server" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/SQL%20SERVER-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="28" alt="SQL Server" />
+    <img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/sqlserver-auto.svg" height="50" alt="SQL Server" />
+  </a>
+  <a href="https://www.sqlite.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlite.svg" height="50" alt="SQLite" />
   </a>
 </p>
 
@@ -100,7 +103,7 @@ Software Engineer with experience building software applications from database d
 ### Game Dev
 <p align="left">
   <a href="https://unity.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/UNITY-000000?style=flat-square&logo=unity&logoColor=white" height="28" alt="Unity" />
+    <img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/unity-auto.svg" height="50" alt="Unity" />
   </a>
 </p>
 
