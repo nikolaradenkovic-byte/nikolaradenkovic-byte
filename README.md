@@ -1,6 +1,6 @@
 # 💫 About Me:
 Software Engineer with experience building software applications from database design and backend APIs down to mobile applications. Worked closely with team members to resolve technical issues and deliver production features. Seeking a Junior Software Engineer position.
-## Tech Stack
+## 💻 Tech Stack
 
 ### Languages
 <p align="left">
